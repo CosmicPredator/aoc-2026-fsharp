@@ -1,0 +1,30 @@
+
+# Build output
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# F# interactive
+*.fsx.cache
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+.fake
