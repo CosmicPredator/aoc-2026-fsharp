@@ -14,7 +14,6 @@ let day1 part input: int =
     |> Seq.countBy id
     |> sortFn
     |> Seq.truncate 3
-    |> Seq.take 3
     |> Seq.map (fun x -> fst x |> int)
     |> Seq.reduce (*)
 
