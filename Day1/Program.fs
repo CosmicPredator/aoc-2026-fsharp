@@ -4,7 +4,7 @@ type Problem =
     | Part1
     | Part2
 
-let day1 part input: int =
+let day1 (part: Problem) (input: seq<string>): int =
     let sortFn = 
         match part with
         | Part1 -> Seq.sortByDescending snd
@@ -19,7 +19,7 @@ let day1 part input: int =
 
 [<EntryPoint>]
 let main _args =
-    let data = "Day1_Input.txt" |> File.ReadLines
+    let data = "input.txt" |> File.ReadLines
     data |> day1 Part1 |> printfn "Part 1 Solution: %d"
     data |> day1 Part2 |> printfn "Part 2 Solution: %d"
     0

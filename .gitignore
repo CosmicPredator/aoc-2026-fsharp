@@ -27,4 +27,7 @@ obj/
 .DS_Store
 Thumbs.db
 
+# Puzzle Input Files
+*.txt
+
 .fake
