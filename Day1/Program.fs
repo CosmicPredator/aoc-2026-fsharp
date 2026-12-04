@@ -4,8 +4,8 @@ type Problem =
     | Part1
     | Part2
 
-let day1 (part: Problem) (input: seq<string>): int =
-    let sortFn = 
+let day1 (part: Problem) (input: seq<string>) : int =
+    let sortFn =
         match part with
         | Part1 -> Seq.sortByDescending snd
         | Part2 -> Seq.sortBy snd
